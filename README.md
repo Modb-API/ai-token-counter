@@ -2,7 +2,7 @@
 
 切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。
 
-[打开工具](https://modb-api.github.io/ai-token-counter/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-token-counter&utm_content=readme)
+[打开工具](https://kit.modbapi.com/ai-token-counter/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-token-counter&utm_content=readme)
 
 ## 示例
 
@@ -16,6 +16,6 @@ Hello world 使用 cl100k_base 得到 2 个 Token。若每百万输入 Token 为
 
 ## 配套资源
 
-[模型指南](https://modb-api.github.io/ai-model-guide/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html) · [gpt-6.2-sol](https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html) · [gpt-6.3-astra](https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html) · [AI API · 成本计算器](https://modb-api.github.io/ai-api-cost-calculator/) · [上下文余量计算器](https://modb-api.github.io/ai-context-calculator/)
+[模型指南](https://guide.modbapi.com/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [上下文余量计算器](https://kit.modbapi.com/ai-context-calculator/)
 
 BPE: [gpt-tokenizer 3.4.0](https://github.com/niieani/gpt-tokenizer) · [MIT license](LICENSE-tokenizer.txt)
