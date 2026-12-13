@@ -1,0 +1,11 @@
+# Token 分词与费用计算器 / Offline token counter
+
+> 切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。
+
+Hello world 使用 cl100k_base 得到 2 个 Token。若每百万输入 Token 为 2 美元，重复 1,000 次的输入费用为 0.004 美元。
+
+Compare two BPE encodings locally. Hello world uses two cl100k_base tokens. At $2 per million, 1,000 copies cost $0.004.
+
+[Tool](https://modb-api.github.io/ai-token-counter/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-token-counter&utm_content=llms)
+
+[模型指南](https://modb-api.github.io/ai-model-guide/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html) · [gpt-6.2-sol](https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html) · [gpt-6.3-astra](https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html) · [AI API · 成本计算器](https://modb-api.github.io/ai-api-cost-calculator/) · [上下文余量计算器](https://modb-api.github.io/ai-context-calculator/)

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Token 分词与费用计算器 · Offline token counter | ModbAPI</title>
+    <meta
+      name="description"
+      content="切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。"
+    />
+    <link rel="canonical" href="https://modb-api.github.io/ai-token-counter/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Token 分词与费用计算器" />
+    <meta
+      property="og:description"
+      content="切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。"
+    />
+    <meta
+      property="og:url"
+      content="https://modb-api.github.io/ai-token-counter/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Offline token counter" />
+    <meta
+      name="twitter:description"
+      content="切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Token 分词与费用计算器",
+        "alternateName": "Offline token counter",
+        "description": "切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。",
+        "url": "https://modb-api.github.io/ai-token-counter/",
+        "inLanguage": "zh-CN",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="cl100k_base.js"></script>
+    <script defer src="o200k_base.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"
+          ><b>M</b> ModbAPI　/　工具 13</a
+        ><a href="https://github.com/Modb-API/ai-token-counter">GitHub ↗</a>
+      </nav>
+      <header>
+        <small>OFFLINE TOKEN COUNTER</small>
+        <h1>Token 分词与费用计算器</h1>
+        <p>切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。</p>
+      </header>
+      <section>
+        <form>
+          <label
+            >待统计文本<textarea rows="4" maxlength="20000" required>
+Hello world</textarea></label
+          ><label
+            >编码<select>
+              <option>cl100k_base</option>
+              <option>o200k_base</option>
+            </select></label
+          ><label
+            >输入价 · USD / 百万 Token<input
+              type="number"
+              value="2"
+              min="0"
+              max="100000"
+              step="any"
+              required /></label
+          ><label
+            >请求次数<input
+              type="number"
+              value="1000"
+              min="1"
+              max="100000000"
+              step="1"
+              required
+          /></label>
+          <div class="actions"><button type="reset">恢复示例</button></div>
+        </form>
+        <aside>
+          <div class="actions">
+            <small>结果预览</small><button id="copy">复制结果</button>
+          </div>
+          <h2 id="headline" aria-live="polite"></h2>
+          <pre id="output"></pre>
+          <p id="tip"></p>
+          <span id="status" role="status"></span>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <h2>用示例核对结果</h2>
+          <p>
+            Hello world 使用 cl100k_base 得到 2 个 Token。若每百万输入 Token 为
+            2 美元，重复 1,000 次的输入费用为 0.004 美元。
+          </p>
+        </div>
+        <div>
+          <h2>使用要点</h2>
+          <p>
+            计算范围只含输入文本。角色包装、图片、缓存折扣及输出另计。编码应按实际模型指定；文本先在本地分词，最多
+            20,000 个字符。
+          </p>
+        </div>
+      </article>
+      <h2>配套工具与教程</h2>
+      <div class="links">
+        <a href="https://modb-api.github.io/ai-model-guide/">模型指南 ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html"
+          >GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？ ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html"
+          >gpt-6.2-sol ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html"
+          >gpt-6.3-astra ↗</a
+        ><a href="https://modb-api.github.io/ai-api-cost-calculator/"
+          >AI API · 成本计算器 ↗</a
+        ><a href="https://modb-api.github.io/ai-context-calculator/"
+          >上下文余量计算器 ↗</a
+        >
+      </div>
+      <footer>
+        <span>本地计算，输入内容不会上传。</span
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ai-token-counter&amp;utm_content=tool"
+          >在 ModbAPI 核对模型和定价 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
